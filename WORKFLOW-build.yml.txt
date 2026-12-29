@@ -17,4 +17,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: swordssouls-jar
-          path: build/libs/swordssouls-1.20.1-1.0.1.jar
+          path: build/libs/swordssouls-1.20.1-1.0.2.jar
