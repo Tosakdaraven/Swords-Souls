@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="swordssouls"
+version="1.0.0"
+displayName="Swords Souls"
+authors="Jason"
+description="Long Diamond Sword: espada longa pesada estilo soulslike, com animacoes unicas e compatibilidade com Better Combat."
+[[dependencies.swordssouls]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.swordssouls]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.swordssouls]]
+modId="playeranimator"
+mandatory=true
+versionRange="[1.0.2-rc1,)"
+ordering="AFTER"
+side="BOTH"

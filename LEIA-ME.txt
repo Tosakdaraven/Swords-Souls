@@ -1,0 +1,3 @@
+Swords Souls - Long Diamond Sword (Minecraft 1.20.1 Forge)
+Receita: diamante em cima, bloco de diamante no meio, graveto embaixo (coluna do meio).
+Precisa do Player Animator 1.0.2-rc1 na pasta mods. Better Combat e opcional: com ele, a espada usa os golpes de claymore dele; sem ele, usa as animacoes soulslike do mod.
